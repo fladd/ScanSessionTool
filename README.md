@@ -66,6 +66,12 @@ The full documentation can be found from within the programme, by clicking on
 the "?" button, or by selecting "Scan Session Tool Help" from the Help menu,
 as well as at https://fladd.github.io/ScanSessionTool/.
 
+Citation
+--------
+If you use Scan Session Tool in your work, please cite the following publication:
+
+> Krause, F. & Kogias, N. (2024). Scan Session Tool: (f)MRI scan session documentation and archiving. _Journal of Open Source Software, 9(100), 6126_. https://doi.org/10.21105/joss.06126
+
 Automated tests
 ---------------
 Core functionality of Scan Session Tool can be tested automatically.
@@ -78,13 +84,6 @@ Then, run tests from this directory:
 ```
 python -m unittest -v
 ```
-
-Citation
---------
-If you use Scan Session Tool in your work, please cite the following publication:
-
-> Krause, F. & Kogias, N. (2024). Scan Session Tool: (f)MRI scan session documentation and archiving. _Journal of Open Source Software, 9(100), 6126_. https://doi.org/10.21105/joss.06126
-
 
 Contributing
 ------------
