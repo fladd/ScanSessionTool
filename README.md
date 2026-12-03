@@ -79,6 +79,13 @@ Then, run tests from this directory:
 python -m unittest -v
 ```
 
+Citation
+--------
+If you use Scan Session Tool in your work, please cite the following publication:
+
+> Krause, F. & Kogias, N. (2024). Scan Session Tool: (f)MRI scan session documentation and archiving. _Journal of Open Source Software, 9(100), 6126_. https://doi.org/10.21105/joss.06126
+
+
 Contributing
 ------------
 We very much welcome contributions to Scan Session Tool, and there are multiple ways to contribute. Contributions are always handled transparently through the public GitHub interface.
